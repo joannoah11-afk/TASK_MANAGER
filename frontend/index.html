@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- Auth Section -->
+        <div id="auth-section">
+            <h2>Login / Register</h2>
+            <form id="auth-form">
+                <input type="text" id="username" placeholder="Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit" id="login-btn">Login</button>
+                <button type="button" id="register-btn">Register</button>
+            </form>
+            <p id="auth-msg"></p>
+        </div>
+
+        <!-- Task Section -->
+        <div id="task-section" style="display: none;">
+            <div class="header">
+                <h2>My Tasks</h2>
+                <button id="logout-btn">Logout</button>
+            </div>
+            
+            <form id="task-form">
+                <input type="text" id="task-title" placeholder="New task title..." required>
+                <input type="text" id="task-desc" placeholder="Task description...">
+                <button type="submit">Add Task</button>
+            </form>
+
+            <div class="filters">
+                <label><input type="radio" name="filter" value="all" checked> All</label>
+                <label><input type="radio" name="filter" value="active"> Active</label>
+                <label><input type="radio" name="filter" value="completed"> Completed</label>
+            </div>
+
+            <ul id="task-list"></ul>
+            
+            <div class="pagination">
+                <button id="prev-btn">Prev</button>
+                <span id="page-info">Page 1</span>
+                <button id="next-btn">Next</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
